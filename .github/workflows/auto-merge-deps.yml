@@ -16,7 +16,7 @@ permissions: {}
 # for the checks itself, so the local copy is no longer needed.
 jobs:
   auto-merge:
-    uses: netresearch/.github/.github/workflows/auto-merge-deps.yml@main
+    uses: lufox-digital/.github/.github/workflows/auto-merge-deps.yml@main
     permissions:
       contents: write
       pull-requests: write
